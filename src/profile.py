@@ -8,7 +8,6 @@ from __future__ import annotations
 
 PROFILE = {
     "name": "Rohith Bayya",
-    "email": "rohithbr6@gmail.com",
     "location": "New York, NY",
     "experience_years": 3,
     "education": "M.S. Data Analytics Engineering — George Mason University (2025)",

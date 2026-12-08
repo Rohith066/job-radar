@@ -20,8 +20,7 @@ Phase 1, **Software / Backend / Full-Stack Engineering**, US only, ~3 years
 experience, M.S. Data Analytics Engineering (George Mason, 2025).
 Early-career roles are the focus: explicit new-grad / entry-level / Engineer I
 signals score highest, and nothing at or under the 4-year ceiling is penalised.
-Needs visa sponsorship, which is why the work-authorization filter exists and is
-a hard drop rather than a score penalty.
+The work-authorization filter is a hard drop rather than a score penalty.
 
 Two resumes drive matching: `config/resume_de.txt` and `config/resume_ai.txt`.
 The matcher scores against both and keeps the better fit.

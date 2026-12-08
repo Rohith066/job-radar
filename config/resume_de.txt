@@ -1,5 +1,5 @@
 ROHITH BAYYA
-New York, NY | +1-720-436-4161 | rohithbr6@gmail.com | LinkedIn | GitHub
+New York, NY | LinkedIn | GitHub
 Data Engineer | Analytics Engineering | dbt · Snowflake · Airflow · Spark
 
 SUMMARY
